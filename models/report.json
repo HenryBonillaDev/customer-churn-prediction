@@ -1,0 +1,179 @@
+{
+  "best_model": "LightGBM",
+  "thresholds": {
+    "Regresión Logística": 0.6218693608897015,
+    "LightGBM": 0.6159675168258867,
+    "MLP": 0.34835988312221056
+  },
+  "metrics": {
+    "Regresión Logística": {
+      "Umbral": 0.6219,
+      "ROC-AUC": 0.9077,
+      "PR-AUC": 0.7782,
+      "Accuracy": 0.8304,
+      "Precision": 0.6477,
+      "Recall": 0.7914,
+      "F1": 0.7124,
+      "Brier": 0.13
+    },
+    "LightGBM": {
+      "Umbral": 0.616,
+      "ROC-AUC": 0.9146,
+      "PR-AUC": 0.802,
+      "Accuracy": 0.8446,
+      "Precision": 0.6895,
+      "Recall": 0.754,
+      "F1": 0.7203,
+      "Brier": 0.1194
+    },
+    "MLP": {
+      "Umbral": 0.3484,
+      "ROC-AUC": 0.9016,
+      "PR-AUC": 0.755,
+      "Accuracy": 0.8325,
+      "Precision": 0.6605,
+      "Recall": 0.7594,
+      "F1": 0.7065,
+      "Brier": 0.1104
+    }
+  },
+  "auc_ci95": {
+    "Regresión Logística": {
+      "IC95% inf": 0.8924,
+      "IC95% sup": 0.9245
+    },
+    "LightGBM": {
+      "IC95% inf": 0.8999,
+      "IC95% sup": 0.9298
+    },
+    "MLP": {
+      "IC95% inf": 0.8862,
+      "IC95% sup": 0.9187
+    }
+  },
+  "business": {
+    "Regresión Logística": {
+      "churn capturado top 20%": 0.5882,
+      "lift top 20%": 2.9412,
+      "beneficio máximo (USD)": 60465.62,
+      "% base a contactar": 0.5145
+    },
+    "LightGBM": {
+      "churn capturado top 20%": 0.5963,
+      "lift top 20%": 2.9813,
+      "beneficio máximo (USD)": 62236.58,
+      "% base a contactar": 0.4592
+    },
+    "MLP": {
+      "churn capturado top 20%": 0.5722,
+      "lift top 20%": 2.861,
+      "beneficio máximo (USD)": 60004.48,
+      "% base a contactar": 0.4351
+    }
+  },
+  "best_params": {
+    "Regresión Logística": {
+      "model__C": 0.9643857615941438,
+      "model__l1_ratio": 0.5
+    },
+    "LightGBM": {
+      "model__colsample_bytree": 0.6289708138575778,
+      "model__learning_rate": 0.05973123133690231,
+      "model__min_child_samples": 69,
+      "model__n_estimators": 151,
+      "model__num_leaves": 8,
+      "model__reg_lambda": 0.002357279455676982,
+      "model__subsample": 0.9588863031813307,
+      "model__subsample_freq": 1
+    },
+    "MLP": {
+      "model__alpha": 0.0005975027999960298,
+      "model__batch_size": 128,
+      "model__hidden_layer_sizes": [
+        64,
+        32
+      ],
+      "model__learning_rate_init": 0.0018478653935272552
+    }
+  },
+  "cv_auc": {
+    "Regresión Logística": 0.8979,
+    "LightGBM": 0.9127,
+    "MLP": 0.8957
+  },
+  "permutation_importance": {
+    "tenure_in_months": {
+      "Regresión Logística": 0.11157,
+      "LightGBM": 0.02464,
+      "MLP": 0.23754
+    },
+    "contract": {
+      "Regresión Logística": 0.11196,
+      "LightGBM": 0.12342,
+      "MLP": 0.08848
+    },
+    "number_of_referrals": {
+      "Regresión Logística": 0.12104,
+      "LightGBM": 0.06841,
+      "MLP": 0.08628
+    },
+    "monthly_charge": {
+      "Regresión Logística": 0.13263,
+      "LightGBM": 0.0069,
+      "MLP": 0.00184
+    },
+    "total_charges": {
+      "Regresión Logística": 0.02524,
+      "LightGBM": 0.0014,
+      "MLP": 0.04367
+    },
+    "dependents": {
+      "Regresión Logística": 0.03143,
+      "LightGBM": 0.00429,
+      "MLP": 0.00606
+    },
+    "total_revenue": {
+      "Regresión Logística": 9e-05,
+      "LightGBM": 0.00013,
+      "MLP": 0.03748
+    },
+    "referred_a_friend": {
+      "Regresión Logística": 0.02327,
+      "LightGBM": 0.00036,
+      "MLP": 0.01063
+    },
+    "number_of_dependents": {
+      "Regresión Logística": 0.00012,
+      "LightGBM": 0.01154,
+      "MLP": 0.01112
+    },
+    "married": {
+      "Regresión Logística": 0.0074,
+      "LightGBM": 0.00436,
+      "MLP": 0.00929
+    },
+    "age": {
+      "Regresión Logística": 0.00448,
+      "LightGBM": 0.01051,
+      "MLP": 0.006
+    },
+    "payment_method": {
+      "Regresión Logística": 0.00521,
+      "LightGBM": 0.00281,
+      "MLP": 0.00686
+    }
+  },
+  "campaign_assumptions": {
+    "cost": 50,
+    "success": 0.3,
+    "months": 12
+  },
+  "model_files": {
+    "Regresión Logística": "regresion_logistica",
+    "LightGBM": "lightgbm",
+    "MLP": "mlp"
+  },
+  "n_train": 5634,
+  "n_test": 1409,
+  "n_features": 69
+}

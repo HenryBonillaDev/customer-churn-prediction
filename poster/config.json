@@ -1,0 +1,15 @@
+{
+  "integrantes": [
+    "HENRY DUVAN ALEXANDER BONILLA URREGO",
+    "JORGE HENAO GARZON",
+    "FRANCISCO RICARDO KOZMA FERNANDEZ",
+    "EDUIN ORTIZ NABOLLAN",
+    "BENJAMIN YARA LAMPREA"
+  ],
+  "docente": "Hamilton Rivera Flor",
+  "links": {
+    "Aplicación Streamlit": "https://URL-DE-LA-APP.streamlit.app",
+    "Repositorio de código": "https://github.com/HenryBonillaDev/customer-churn-prediction",
+    "Video de sustentación": "https://youtu.be/ID-DEL-VIDEO"
+  }
+}

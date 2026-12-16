@@ -1,0 +1,206 @@
+{
+  "numeric": {
+    "age": {
+      "min": 19.0,
+      "max": 80.0,
+      "median": 46.0
+    },
+    "number_of_dependents": {
+      "min": 0.0,
+      "max": 9.0,
+      "median": 0.0
+    },
+    "number_of_referrals": {
+      "min": 0.0,
+      "max": 11.0,
+      "median": 0.0
+    },
+    "tenure_in_months": {
+      "min": 1.0,
+      "max": 72.0,
+      "median": 29.0
+    },
+    "avg_monthly_long_distance_charges": {
+      "min": 0.0,
+      "max": 49.99,
+      "median": 22.89
+    },
+    "avg_monthly_gb_download": {
+      "min": 0.0,
+      "max": 85.0,
+      "median": 17.0
+    },
+    "monthly_charge": {
+      "min": 18.25,
+      "max": 118.75,
+      "median": 70.35
+    },
+    "total_charges": {
+      "min": 18.8,
+      "max": 8684.8,
+      "median": 1394.55
+    },
+    "total_refunds": {
+      "min": 0.0,
+      "max": 49.79,
+      "median": 0.0
+    },
+    "total_extra_data_charges": {
+      "min": 0.0,
+      "max": 150.0,
+      "median": 0.0
+    },
+    "total_long_distance_charges": {
+      "min": 0.0,
+      "max": 3564.72,
+      "median": 401.44
+    },
+    "total_revenue": {
+      "min": 21.36,
+      "max": 11979.34,
+      "median": 2108.64
+    },
+    "latitude": {
+      "min": 32.555828,
+      "max": 41.962127,
+      "median": 36.205465
+    },
+    "longitude": {
+      "min": -124.301372,
+      "max": -114.192901,
+      "median": -119.595293
+    },
+    "population": {
+      "min": 11.0,
+      "max": 105285.0,
+      "median": 17554.0
+    }
+  },
+  "categorical": {
+    "gender": [
+      "Female",
+      "Male"
+    ],
+    "married": [
+      "No",
+      "Yes"
+    ],
+    "dependents": [
+      "No",
+      "Yes"
+    ],
+    "referred_a_friend": [
+      "No",
+      "Yes"
+    ],
+    "offer": [
+      "Offer A",
+      "Offer B",
+      "Offer C",
+      "Offer D",
+      "Offer E",
+      "Sin oferta"
+    ],
+    "phone_service": [
+      "No",
+      "Yes"
+    ],
+    "multiple_lines": [
+      "No",
+      "Yes"
+    ],
+    "internet_service": [
+      "No",
+      "Yes"
+    ],
+    "internet_type": [
+      "Cable",
+      "DSL",
+      "Fiber Optic",
+      "Sin internet"
+    ],
+    "online_security": [
+      "No",
+      "Yes"
+    ],
+    "online_backup": [
+      "No",
+      "Yes"
+    ],
+    "device_protection_plan": [
+      "No",
+      "Yes"
+    ],
+    "premium_tech_support": [
+      "No",
+      "Yes"
+    ],
+    "streaming_tv": [
+      "No",
+      "Yes"
+    ],
+    "streaming_movies": [
+      "No",
+      "Yes"
+    ],
+    "streaming_music": [
+      "No",
+      "Yes"
+    ],
+    "unlimited_data": [
+      "No",
+      "Yes"
+    ],
+    "contract": [
+      "Month-to-Month",
+      "One Year",
+      "Two Year"
+    ],
+    "paperless_billing": [
+      "No",
+      "Yes"
+    ],
+    "payment_method": [
+      "Bank Withdrawal",
+      "Credit Card",
+      "Mailed Check"
+    ]
+  },
+  "raw_inputs": [
+    "age",
+    "number_of_dependents",
+    "number_of_referrals",
+    "tenure_in_months",
+    "avg_monthly_long_distance_charges",
+    "avg_monthly_gb_download",
+    "monthly_charge",
+    "total_charges",
+    "total_refunds",
+    "total_extra_data_charges",
+    "total_long_distance_charges",
+    "total_revenue",
+    "latitude",
+    "longitude",
+    "population",
+    "gender",
+    "married",
+    "dependents",
+    "referred_a_friend",
+    "offer",
+    "phone_service",
+    "multiple_lines",
+    "internet_service",
+    "internet_type",
+    "online_security",
+    "online_backup",
+    "device_protection_plan",
+    "premium_tech_support",
+    "streaming_tv",
+    "streaming_movies",
+    "streaming_music",
+    "unlimited_data",
+    "contract",
+    "paperless_billing",
+    "payment_method"
+  ]
+}
